@@ -10,12 +10,12 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe |Design Prom 6|
+| Date du TD |17/12/26|
+| Dépôt Git (URL) |https://github.com/romeo3432/ecommerce-20261217|
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant |https://github.com/romeo3432/ecommerce-20261217|
 
 ### Membres du groupe
 
