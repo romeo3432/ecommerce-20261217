@@ -15,4 +15,10 @@ class CategorieModel
 
         return $this->db->query($sql)->fetchAll(PDO::FETCH_ASSOC);
     }
+    public function trouver_categorie(int $id): array|false
+{
+    $q = $this->db->prepare('SELECT * FROM categorie WHERE id = ?');
+    $q->execute([$id]);
+    return $q->fetch(PDO::FETCH_ASSOC);
+}
 }

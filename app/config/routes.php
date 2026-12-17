@@ -15,6 +15,18 @@ function page($vue, $donnees = []) {
     Flight::render($vue, [], 'contenu');
     Flight::render('layout', $donnees);
 }
+Flight::route('/categorie/@id:[0-9]+', function ($id) {
+    $model = new CategorieModel(Flight::db());
+    $fiche = $model->trouver_categorie((int) $id);
+
+    if (!$fiche) {
+        Flight::notFound();
+        return;
+    }
+    Flight::view()->set('fiche', $fiche);
+    page('categorie', ['titre' => $fiche['nom']]);
+});
+
 Flight::route('/', function () {
     //Flight::render('home', ['titre' => 'Accueil']);
     page('home', ['titre' => 'Accueil']);
