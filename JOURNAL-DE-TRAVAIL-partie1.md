@@ -22,7 +22,7 @@
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
 | 1 | | | | | |
-| 2 | | | | | |
+| 2 | RAMAROSON |Mikantoniaindraibe Samoelina |4134 |mikantoniaina2104@gmail.com | Mikanto4134 |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
