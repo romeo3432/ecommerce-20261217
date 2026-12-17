@@ -1,6 +1,7 @@
 <?php
 
 $dossier = __DIR__ . '/data';
+$dos = __DIR__ . '/sql';
 $fichier = $dossier . '/shop.sqlite';
 
 if (file_exists($fichier)) {
@@ -12,7 +13,7 @@ try {
     $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
     $pdo->exec('PRAGMA foreign_keys = ON');
 
-    $pdo->exec(file_get_contents($dossier . '/schema.sql'));
+    $pdo->exec(file_get_contents($dos . '/schema.sql'));
 
     echo "Base créée : $fichier\n";
     foreach (['categorie'] as $table) {
